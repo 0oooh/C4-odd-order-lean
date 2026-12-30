@@ -9,7 +9,7 @@ How many edges can a graph on $q^2+q$ vertices have if it contains no four-cycle
 For every odd integer $q\ge 10^{100}$, the paper proves
 
 $$
-\operatorname{ex}(q^2+q,C_4)\le \frac{q(q+1)^2}{2}-q.
+\mathrm{ex}(q^2+q,C_4)\le \frac{q(q+1)^2}{2}-q.
 $$
 
 **Equality holds for odd prime powers in this range.** The lower-bound construction works for every odd prime power, without a size threshold.
