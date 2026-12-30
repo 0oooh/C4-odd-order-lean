@@ -1,0 +1,15 @@
+name = "odd_c4"
+defaultTargets = ["OddAudit"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "OddAudit"
+srcDir = "src"
+roots = ["FormalConjecturesUtil", "Exchange", "Marking", "VertexTrace", "TraceTwo", "GlobalBound", "Witness", "OddIdentity", "Adjoin", "FourCycle", "OddTransfer", "OddPacking", "OddCover", "OddVariance", "OddCap", "OddSurvivors", "OddProfile", "OddSingleMiss", "OddNearMass", "OddNearRows", "OddNearHits", "OddNearCost", "OddSupports", "OddDistribution", "OddHeavy", "OddPairWeight", "OddLinear", "ColumnRank", "ColumnLattice", "OddCorrection", "OddPrivate", "OddSigns", "OddIntegral", "OddObstruction", "OddRankSmall", "OddGraphIntegral", "OddAbsolute", "OddCompleted", "OddPositive", "OddGraphSigns", "OddSignBudget", "OddFramework", "OddStability", "OddLocalPlane", "OddPackingCap", "OddIndependent", "OddNecessary", "OddNearTransfer", "OddNearExtract", "OddFarMass", "OddRectangleCost", "OddNoRectangle", "OddConflictRows", "OddConflict", "OddLightPair", "OddLightDense", "OddFarStart", "OddLightSelect", "OddLightPacking", "OddFarCenter", "OddFarExtract", "OddLargeRows", "OddSmallDefs", "OddCommonMiss", "OddSmallRows", "OddSmallRowsCount", "OddBadImage", "OddSmallCoverage", "OddSmallDensity", "OddSmallTypical", "OddSmallPartners", "OddSmallBlock", "OddSmallLightCost", "OddSmallSecond", "OddSmallBlocks", "OddSmallDisjoint", "OddFirstDefs", "OddFirstCore", "OddSmallConflict", "OddSmallEnlarge", "OddSmallExtended", "OddSmallEquality", "OddSmallEnd", "OddSmallSizes", "OddFirstOutside", "OddPlaneCount", "OddPlaneDense", "OddPlaneBudget", "OddPlanePeelCost", "OddPlanePeel", "OddPlaneFinish", "OddPlaneCapped", "OddPlaneExcess", "OddPlaneDelete", "OddPlaneBound", "OddFirstProfile", "OddExactUpper", "OddAffine", "OddAffineCount", "OddExact", "OddBoundedError", "OddAudit"]

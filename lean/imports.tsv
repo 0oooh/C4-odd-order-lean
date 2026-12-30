@@ -1,0 +1,103 @@
+module	direct_imports	lines	bytes	role	local_depth	local_closure_count	axiom_reports	import_all
+FormalConjecturesUtil	Mathlib	4	96	adapter	0	1	0	
+Exchange	FormalConjecturesUtil	241	10007	proof	1	2	8	
+Marking	Exchange	143	5825	proof	2	3	3	
+VertexTrace	Marking	209	8204	proof	3	4	4	
+TraceTwo	VertexTrace	131	4789	proof	4	5	4	
+GlobalBound	Marking	145	6200	proof	3	4	5	
+Witness	TraceTwo GlobalBound	242	10295	proof	5	7	7	
+OddIdentity	Witness	187	7756	proof	6	8	10	
+Adjoin	TraceTwo	52	2064	proof	5	6	2	
+FourCycle	Marking Mathlib.Combinatorics.SimpleGraph.CycleGraph Mathlib.Combinatorics.SimpleGraph.Extremal.Basic	146	5766	proof	3	4	2	
+OddTransfer	Adjoin FourCycle	140	5688	proof	6	8	5	
+OddPacking	OddIdentity OddTransfer	250	10369	proof	7	12	13	
+OddCover	OddPacking	197	8459	proof	8	13	5	
+OddVariance	Mathlib	251	10887	proof	0	1	7	
+OddCap	OddIdentity OddVariance OddPacking	296	12393	proof	8	14	6	
+OddSurvivors	OddCover OddCap	214	8916	proof	9	16	8	
+OddProfile	OddCap	252	10256	proof	9	15	8	
+OddSingleMiss	OddSurvivors OddProfile	94	3578	proof	10	18	4	
+OddNearMass	OddSingleMiss	56	2486	proof	11	19	1	
+OddNearRows	OddSingleMiss	122	5332	proof	11	19	3	
+OddNearHits	OddSingleMiss	62	2249	proof	11	19	1	
+OddNearCost	OddSingleMiss	86	3623	proof	11	19	3	
+OddSupports	OddCap	255	10767	proof	9	15	12	
+OddDistribution	OddSupports OddProfile	98	3991	proof	10	17	3	
+OddHeavy	OddSupports	85	3560	proof	10	16	2	
+OddPairWeight	OddSupports	144	6546	proof	10	16	7	
+OddLinear	OddDistribution OddHeavy OddPairWeight	91	3886	proof	11	20	2	
+ColumnRank	Mathlib	135	5963	proof	0	1	3	
+ColumnLattice	ColumnRank	108	4940	proof	1	2	2	
+OddCorrection	ColumnLattice	153	6794	proof	2	3	7	
+OddPrivate	Mathlib	53	1896	proof	0	1	3	
+OddSigns	Mathlib	111	4733	proof	0	1	4	
+OddIntegral	OddCorrection OddPrivate OddSigns	151	6952	proof	3	6	3	
+OddObstruction	OddSupports OddProfile OddCorrection	259	11518	proof	10	20	5	
+OddRankSmall	OddLinear OddIntegral OddObstruction	171	7575	proof	12	28	6	
+OddGraphIntegral	OddLinear OddIntegral OddObstruction OddRankSmall	108	4656	proof	13	29	2	
+OddAbsolute	Mathlib	152	6480	proof	0	1	2	
+OddCompleted	OddObstruction OddAbsolute	278	13052	proof	11	22	5	
+OddPositive	OddSigns	69	2872	proof	1	2	1	
+OddGraphSigns	OddGraphIntegral OddCompleted OddPositive	167	7222	proof	14	33	2	
+OddSignBudget	OddPositive	108	4753	proof	2	3	7	
+OddFramework	OddTransfer	81	2751	proof	7	9	2	
+OddStability	OddGraphSigns OddSignBudget OddFramework	103	3982	proof	15	36	5	
+OddLocalPlane	OddStability	64	2824	proof	16	37	1	
+OddPackingCap	OddCap OddTransfer	42	1584	proof	9	15	1	
+OddIndependent	OddLocalPlane OddPackingCap	79	3040	proof	17	39	3	
+OddNecessary	OddCap OddCover OddFramework	91	3770	proof	9	17	3	
+OddNearTransfer	OddIndependent OddSurvivors OddNecessary	118	5064	proof	18	43	3	
+OddNearExtract	OddNearMass OddNearRows OddNearHits OddNearCost OddNearTransfer	132	6176	proof	19	49	3	
+OddFarMass	OddSingleMiss	156	6885	proof	11	19	5	
+OddRectangleCost	OddFarMass OddSupports	170	7928	proof	12	21	6	
+OddNoRectangle	OddRectangleCost	77	3453	proof	13	22	1	
+OddConflictRows	OddSingleMiss	278	12214	proof	11	19	4	
+OddConflict	OddConflictRows	225	10262	proof	12	20	5	
+OddLightPair	OddSingleMiss	192	8281	proof	11	19	11	
+OddLightDense	OddLightPair	163	7602	proof	12	20	1	
+OddFarStart	OddLightDense	96	4480	proof	13	21	2	
+OddLightSelect	OddLightPair	228	10096	proof	12	20	6	
+OddLightPacking	OddSurvivors	88	3718	proof	10	17	1	
+OddFarCenter	OddLightSelect OddLightPacking OddSingleMiss	75	3035	proof	13	22	2	
+OddFarExtract	OddNoRectangle OddConflict OddFarStart OddFarCenter	74	3563	proof	14	31	3	
+OddLargeRows	OddNearExtract OddFarExtract	68	3014	proof	20	62	4	
+OddSmallDefs	OddLargeRows	23	619	proof	21	63	1	
+OddCommonMiss	OddSmallDefs	198	8926	proof	22	64	12	
+OddSmallRows	OddSmallDefs	178	7862	proof	22	64	9	
+OddSmallRowsCount	OddSmallRows	154	6682	proof	23	65	8	
+OddBadImage	OddCommonMiss OddSmallRowsCount	101	4782	proof	24	67	4	
+OddSmallCoverage	OddSmallRowsCount OddCommonMiss	140	5977	proof	24	67	6	
+OddSmallDensity	OddSmallCoverage	125	5579	proof	25	68	7	
+OddSmallTypical	OddBadImage OddSmallDensity	179	8517	proof	26	70	4	
+OddSmallPartners	OddSmallCoverage	87	3511	proof	25	68	2	
+OddSmallBlock	OddSmallTypical OddSmallPartners	193	9349	proof	27	72	6	
+OddSmallLightCost	OddSmallCoverage	189	8065	proof	25	68	7	
+OddSmallSecond	OddSmallLightCost OddSmallPartners OddSmallTypical	80	3481	proof	27	73	1	
+OddSmallBlocks	OddSmallBlock OddSmallSecond	61	2078	proof	28	75	5	
+OddSmallDisjoint	OddSmallBlocks	57	2039	proof	29	76	3	
+OddFirstDefs	OddSmallRowsCount	19	506	proof	24	66	1	
+OddFirstCore	OddFirstDefs	89	3349	proof	25	67	3	
+OddSmallConflict	OddSmallDisjoint OddFirstCore	106	4267	proof	30	79	2	
+OddSmallEnlarge	OddSmallDensity	270	13349	proof	26	69	6	
+OddSmallExtended	OddSmallConflict OddSmallEnlarge	113	4939	proof	31	81	4	
+OddSmallEquality	OddSmallDisjoint OddSmallBlocks	131	5968	proof	30	77	3	
+OddSmallEnd	OddSmallBlocks	119	5343	proof	29	76	3	
+OddSmallSizes	OddSmallBlocks	146	6538	proof	29	76	1	
+OddFirstOutside	OddFirstDefs	103	4141	proof	25	67	2	
+OddPlaneCount	OddLinear	97	4116	proof	12	21	1	
+OddPlaneDense	OddPlaneCount	77	3115	proof	13	22	2	
+OddPlaneBudget	OddSmallRows OddPlaneCount	62	2351	proof	23	66	2	
+OddPlanePeelCost	OddPlaneBudget	58	2502	proof	24	67	1	
+OddPlanePeel	OddRankSmall OddIntegral	126	5380	proof	13	29	1	
+OddPlaneFinish	OddLocalPlane OddGraphIntegral	168	7594	proof	17	38	1	OddGraphIntegral
+OddPlaneCapped	OddPlaneDense OddPlanePeelCost OddPlanePeel OddPlaneFinish	56	1919	proof	25	71	2	
+OddPlaneExcess	OddLinear	83	3268	proof	12	21	1	
+OddPlaneDelete	OddCap	54	1817	proof	9	15	1	
+OddPlaneBound	OddPlaneCapped OddPlaneExcess OddPlaneDelete	71	2459	proof	26	74	4	
+OddFirstProfile	OddFirstCore OddFirstOutside OddBadImage OddPlaneBound	143	6775	proof	27	81	4	
+OddExactUpper	OddSmallExtended OddSmallEquality OddSmallEnd OddSmallSizes OddFirstProfile	109	4848	proof	32	97	4	
+OddAffine	Mathlib	93	3351	proof	0	1	1	
+OddAffineCount	OddAffine	75	2855	proof	1	2	3	
+OddExact	OddExactUpper OddAffineCount	78	3092	proof	33	100	6	
+OddBoundedError	OddLargeRows	80	2970	proof	21	63	4	
+OddAudit	OddExact OddBoundedError	36	1195	audit	34	102	6	

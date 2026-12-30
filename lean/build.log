@@ -1,0 +1,530 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Pinned mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Pinned plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+Pinned LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+Pinned importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+Pinned proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Pinned aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Pinned Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+Pinned batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Pinned Cli 50810f72af7618bee62fe9800dc26e806c188703
+Building FormalConjecturesUtil
+Building OddPrivate
+'Erdos614.Odd.rows_lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.rows_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.private_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddVariance
+'Erdos614.Odd.split_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.weighted_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.mixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.excess_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.eliminate_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSigns
+'Erdos614.Odd.Signs.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.no_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.fixed_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.split_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddAbsolute
+'Erdos614.Odd.Absolute.Rows.absolute_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Absolute.Rows.plane_absolute_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ColumnRank
+'Erdos614.ColumnRank.positive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.ColumnRank.l1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.ColumnRank.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddAffine
+'Erdos614.Affine.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Exchange
+'Erdos614.unique_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.complement_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.minimum_of_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.complement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.degree_eq_countAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.mass_eq_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.densest_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPositive
+'Erdos614.Odd.Signs.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ColumnLattice
+'Erdos614.ColumnRank.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.ColumnRank.sparse_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddAffineCount
+'Erdos614.Affine.infinity_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Affine.affine_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Affine.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Marking
+'Erdos614.mark_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.mass_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.marking_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSignBudget
+'Erdos614.Odd.Signs.column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.erase_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.budget_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.budget_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.off_diagonal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Signs.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddCorrection
+'Erdos614.Odd.incidence_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.vanish_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.row_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.restore_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.correction_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building GlobalBound
+'Erdos614.codegree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.sum_codegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.degree_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.global_edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.global_edge_bound_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building VertexTrace
+'Erdos614.sparseOn_insert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.extendVertex_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.sparse_extendVertex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.edge_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FourCycle
+'Erdos614.sparse_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.fixed_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddIntegral
+'Erdos614.Odd.integral_of_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.rank_of_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.integer_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building TraceTwo
+'Erdos614.trace_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.trace_two_disjoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.trace_two_degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.trace_two_card_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Adjoin
+'Erdos614.Adjoin.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Adjoin.deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Witness
+'Erdos614.Witness.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Witness.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddTransfer
+'Erdos614.Odd.new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.old_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.preserve_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.plane_parity' depends on axioms: [propext, Quot.sound]
+'Erdos614.Odd.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddIdentity
+'Erdos614.Odd.sum_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.row_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.variance_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.zero_row_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.zero_row_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.zero_row_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFramework
+'Erdos614.Odd.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.eventual_upper_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPacking
+'Erdos614.Odd.U_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.mem_completeRows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.complete_unique_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_no_high_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.completeRows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.P_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddCover
+'Erdos614.Odd.Cover.selected_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.uncovered_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.B_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.C_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddCap
+'Erdos614.Odd.initial_complete_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.signed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.cap_from_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.exposed_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.parity_cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.odd_degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSurvivors
+'Erdos614.Odd.Cover.single_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.single_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.many_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.single_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.survivors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.survivor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.survivor_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.selected_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPackingCap
+'Erdos614.Odd.packing_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSupports
+'Erdos614.Odd.Plane.high_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.X_of_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.X_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.plane_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.plane_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.no_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.NC_subset_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.uniform_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.uniform_support_of_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.full_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.support_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.support_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddProfile
+'Erdos614.Odd.profile_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.exposed_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.profileDL_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.profile_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.profile_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.profile_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.exceptional_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.profile_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneDelete
+'Erdos614.Odd.Plane.after_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNecessary
+'Erdos614.Odd.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.low_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.near_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLightPacking
+'Erdos614.Odd.Cover.light_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddHeavy
+'Erdos614.Odd.Plane.weighted_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.heavy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSingleMiss
+'Erdos614.Odd.single_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.single_no_miss_at_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.single_miss_avoids_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.single_unique_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPairWeight
+'Erdos614.Odd.Plane.high_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.low_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.missing_at_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.column_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.missing_walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.pair_weight_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddDistribution
+'Erdos614.Odd.Plane.low_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.sparse_deficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddObstruction
+'Erdos614.Odd.Plane.restricted_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.restricted_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.restricted_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.missing_pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.no_X_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearMass
+'Erdos614.Odd.Cover.outside_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearHits
+'Erdos614.Odd.Cover.hit_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearRows
+'Erdos614.Odd.Cover.good_le_clean_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.high_missing_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.clean_two_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearCost
+'Erdos614.Odd.Cover.threshold_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.near_floor' depends on axioms: [propext, Quot.sound]
+'Erdos614.Odd.Cover.bounded_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFarMass
+'Erdos614.Odd.Cover.hits_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.hits_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLightPair
+'Erdos614.Odd.Cover.Twin.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.partner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.unique_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.miss_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.heavy_miss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.heavy_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Twin.light_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.light_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddConflictRows
+'Erdos614.Odd.Cover.Conflict.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Conflict.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Conflict.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Conflict.retained_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLinear
+'Erdos614.Odd.Plane.small_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.linear_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddRectangleCost
+'Erdos614.Odd.Cover.high_missing_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.light_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.low_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.full_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.rectangle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.rectangle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddCompleted
+'Erdos614.Odd.Plane.completed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.completed_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.completed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.completed_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLightDense
+'Erdos614.Odd.Cover.light_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLightSelect
+'Erdos614.Odd.Cover.transpose_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.partners_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.typical_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.typical_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.heavy_partner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.light_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddConflict
+'Erdos614.Odd.Cover.Conflict.few_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Conflict.high_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.Conflict.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.conflict_rectangle_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.conflict_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddRankSmall
+'Erdos614.Odd.Plane.card_columnRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.column_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.regular_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.column_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.rank_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.no_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneCount
+'Erdos614.Odd.Plane.thin_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneExcess
+'Erdos614.Odd.Plane.remove_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFarCenter
+'Erdos614.Odd.Cover.P_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFarStart
+'Erdos614.Odd.Cover.far_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddGraphIntegral
+'Erdos614.Odd.Plane.graph_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.graph_integer_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNoRectangle
+'Erdos614.Odd.Cover.rectangle_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFarExtract
+'Erdos614.Odd.Cover.large_light_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.far_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlanePeel
+'Erdos614.Odd.Plane.rank_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneDense
+'Erdos614.Odd.Plane.dense_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.dense_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddGraphSigns
+'Erdos614.Odd.Plane.graph_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.graph_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddStability
+'Erdos614.Odd.Plane.correction_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.correction_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.upper_of_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLocalPlane
+'Erdos614.Odd.Plane.local_plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddIndependent
+'Erdos614.Odd.explicit_plane_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.transfer_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.upper_from_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneFinish
+'Erdos614.Odd.Plane.thin_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearTransfer
+'Erdos614.Odd.near_transfer_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.near_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.near_transfer_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddNearExtract
+'Erdos614.Odd.Cover.p_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.near_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Cover.near_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddLargeRows
+'Erdos614.Odd.large_rows_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.extract_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.large_rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.upper_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallDefs
+'Erdos614.Odd.Small.mem_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddBoundedError
+'Erdos614.Odd.excess_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.one_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.induced_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddCommonMiss
+'Erdos614.Odd.Small.common_eq_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.common_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.common_partner_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.X_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_high_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_high_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.common_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.common_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.common_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallRows
+'Erdos614.Odd.Small.r_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.hits_le_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.r_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.r_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.r_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.few_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.few_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.high_mass_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.high_mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallRowsCount
+'Erdos614.Odd.Small.X_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.single_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.twin_of_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.ones_twos_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.few_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.first_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneBudget
+'Erdos614.Odd.Plane.thin_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.thin_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFirstDefs
+'Erdos614.Odd.Small.mem_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallCoverage
+'Erdos614.Odd.Small.coverage_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.highMiss_le_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddBadImage
+'Erdos614.Odd.Small.Xy_high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.Xy_image_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.image_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.bad_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlanePeelCost
+'Erdos614.Odd.Plane.thin_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFirstCore
+'Erdos614.Odd.Small.core_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.first_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.rich_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallPartners
+'Erdos614.Odd.Small.partner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.heavy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFirstOutside
+'Erdos614.Odd.Small.outside_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.outside_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallDensity
+'Erdos614.Odd.Small.small_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.small_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.absent_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.twos_le_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.coverage_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.many_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallLightCost
+'Erdos614.Odd.Small.lowMiss_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.lowMiss_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.partner_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_column_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_cost_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneCapped
+'Erdos614.Odd.Plane.overfull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Plane.capped_plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallTypical
+'Erdos614.Odd.Small.bad_low_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.typical_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.typical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.typical_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallEnlarge
+'Erdos614.Odd.Small.delta_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.miss_budget_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.miss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.miss_small_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.miss_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.miss_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddPlaneBound
+'Erdos614.Odd.odd_plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.plane_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.disjoint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.disjoint_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallBlock
+'Erdos614.Odd.Small.block_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.block_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.block_partners_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.few_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.block_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallSecond
+'Erdos614.Odd.Small.second_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddFirstProfile
+'Erdos614.Odd.Small.exclude_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.rich_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.few_not_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.rich_high_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallBlocks
+'Erdos614.Odd.Small.heavy_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.blocks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.mate_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallDisjoint
+'Erdos614.Odd.Small.one_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_miss_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallEnd
+'Erdos614.Odd.Small.mate_adj_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_same_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.second_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallSizes
+'Erdos614.Odd.Small.block_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallEquality
+'Erdos614.Odd.Small.two_misses_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.light_adj_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.row_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallConflict
+'Erdos614.Odd.Small.meet_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.shared_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddSmallExtended
+'Erdos614.Odd.Small.low_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.outside_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.conflict_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.enlarged_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddExactUpper
+'Erdos614.Odd.Small.light_incl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.exclude_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.graph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.odd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddExact
+'Erdos614.Odd.affine_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.affine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.odd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.odd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.induced_odd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.induced_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building OddAudit
+Erdos614.sparse_two_iff {n : ℕ} (G : SimpleGraph (Fin n)) : Erdos614.Sparse G 2 ↔ (cycleGraph 4).Free G
+Erdos614.Odd.Small.graph_upper {k : ℕ} {F : SimpleGraph (Fin (k ^ 2 + k))} (free : Erdos614.Sparse F 2)
+  (odd : k % 2 = 1) (hq : 10 ^ 100 ≤ k) : 2 * F.edgeFinset.card + 2 * k ≤ k * (k + 1) ^ 2
+Erdos614.Odd.Small.odd_upper (q : ℕ) (odd : q % 2 = 1) (hq : 10 ^ 100 ≤ q) :
+  extremalNumber (q ^ 2 + q) (cycleGraph 4) + q ≤ q * (q + 1) ^ 2 / 2
+Erdos614.Odd.odd_lower {q : ℕ} (hp : IsPrimePow q) (odd : q % 2 = 1) :
+  q * (q + 1) ^ 2 / 2 ≤ extremalNumber (q ^ 2 + q) (cycleGraph 4) + q
+Erdos614.Odd.odd_exact {q : ℕ} (hp : IsPrimePow q) (odd : q % 2 = 1) (hq : 10 ^ 100 ≤ q) :
+  extremalNumber (q ^ 2 + q) (cycleGraph 4) = q * (q + 1) ^ 2 / 2 - q
+Erdos614.Odd.induced_exact {q : ℕ} (hp : IsPrimePow q) (odd : q % 2 = 1) (hq : 10 ^ 100 ≤ q) :
+  IsLeast
+    {m |
+      ∃ G, G.edgeFinset.card = m ∧ ∀ (s : Finset (Fin (q ^ 2 + q))), s.card = 2 + 2 → ∃ v, 2 ≤ (induce (↑s) G).degree v}
+    ((q ^ 2 + q).choose 2 - (q * (q + 1) ^ 2 / 2 - q))
+'Erdos614.sparse_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.graph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.Small.odd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.odd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.odd_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos614.Odd.induced_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 102 modules, 403 axiom reports, warnings treated as errors.

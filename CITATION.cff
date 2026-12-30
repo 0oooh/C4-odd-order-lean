@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and archived verification files on Zenodo."
+title: "Lean proofs for Four-cycle-free graphs one vertex below the plane order for odd q"
+type: software
+authors:
+  - family-names: Chang
+    given-names: Seohyeon
+repository-code: "https://github.com/0oooh/C4-odd-order-lean"
+preferred-citation:
+  type: unpublished
+  title: "Four-cycle-free graphs one vertex below the plane order for odd q"
+  authors:
+    - family-names: Chang
+      given-names: Seohyeon
+  year: 2026
+  date-published: "2026-12-30"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25792848"
+  url: "https://zenodo.org/records/25792848"
+  notes: "Zenodo preprint with Lean 4 verification files."
